@@ -10,7 +10,7 @@ class Qdex < Formula
 
   def install
     libexec.install "qdex.py"
-    python = Formula["python@3.13"].opt_bin/"python3.13"
+    python = formula_opt_bin("python@3.13")/"python3.13"
     (bin/"qdex").write <<~SH
       #!/bin/sh
       exec "#{python}" "#{libexec}/qdex.py" "$@"

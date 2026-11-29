@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080c13">
+  <meta name="description" content="The official Homebrew tap for Qdex, a keyboard-first neon terminal launcher for macOS.">
+  <meta property="og:title" content="Qdex Homebrew Tap">
+  <meta property="og:description" content="Install the Qdex neon terminal launcher on macOS with one Homebrew command.">
+  <meta property="og:type" content="website">
+  <title>QDEX // HOMEBREW TAP</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #080c13;
+      --panel: #101a26;
+      --line: #264257;
+      --cyan: #66f6ff;
+      --pink: #f27bff;
+      --green: #81ffbd;
+      --muted: #91a6b8;
+      font: 16px/1.65 ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      color: #e5f1fb;
+      background: radial-gradient(ellipse at 50% -20%, #123041 0, transparent 56%), var(--bg);
+    }
+    main { width: min(940px, calc(100% - 36px)); margin: auto; padding: 38px 0 58px; }
+    header { display: flex; justify-content: space-between; gap: 16px; color: var(--green); letter-spacing: .12em; font-size: .78rem; }
+    .hero { padding: clamp(54px, 11vw, 106px) 0 52px; text-align: center; }
+    h1 { margin: 0; color: var(--cyan); font-size: clamp(2.6rem, 10vw, 6rem); letter-spacing: .16em; line-height: 1.1; text-shadow: 0 0 38px #66f6ff66; }
+    .eyebrow { color: var(--pink); letter-spacing: .15em; font-size: .86rem; font-weight: bold; }
+    .hero p { width: min(650px, 100%); margin: 20px auto 28px; color: var(--muted); }
+    .command { margin: 0 auto; padding: 18px; max-width: 700px; overflow-x: auto; color: var(--green); text-align: left; background: #04070ccc; border: 1px solid #81ffbd66; border-radius: 8px; box-shadow: 0 0 32px #81ffbd12; }
+    .command small { display: block; padding-bottom: 6px; color: var(--muted); }
+    .links { display: flex; justify-content: center; flex-wrap: wrap; gap: 24px; margin-top: 20px; }
+    a { color: var(--cyan); text-decoration: none; }
+    a:hover { color: var(--green); }
+    .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+    article { padding: 19px; border: 1px solid var(--line); border-radius: 8px; background: #101a26cc; }
+    article h2 { margin: 0 0 8px; color: var(--cyan); font-size: 1rem; }
+    article p { margin: 0; color: var(--muted); font-size: .87rem; }
+    .note { margin-top: 26px; padding: 17px 20px; border-left: 2px solid var(--pink); background: #f27bff0b; color: var(--muted); }
+    .note strong { color: var(--pink); }
+    footer { display: flex; justify-content: space-between; gap: 14px; margin-top: 42px; padding-top: 16px; border-top: 1px solid var(--line); color: var(--muted); font-size: .8rem; }
+    @media (max-width: 650px) {
+      main { padding-top: 22px; }
+      header { font-size: .63rem; }
+      .cards { grid-template-columns: 1fr; }
+      footer { flex-direction: column; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header><span>ARD-TUBE / HOMEBREW-QDEX</span><span>OFFICIAL TAP</span></header>
+    <section class="hero">
+      <p class="eyebrow">MACOS // TERMINAL // KEYBOARD-FIRST</p>
+      <h1>QDEX</h1>
+      <p>Install the neon terminal file and app launcher with Homebrew. One command gets you from zero to a faster Mac workflow.</p>
+      <div class="command"><small># install Qdex</small>brew install ard-tube/qdex/qdex</div>
+      <nav class="links" aria-label="Project links">
+        <a href="https://ard-tube.github.io/qdex/">PROJECT WEBSITE</a>
+        <a href="https://github.com/ard-tube/qdex">SOURCE &amp; RELEASES</a>
+        <a href="https://github.com/ard-tube/qdex/issues/new/choose">SUPPORT</a>
+      </nav>
+    </section>
+    <section class="cards" aria-label="Formula details">
+      <article><h2>ONE COMMAND</h2><p>Homebrew installs Qdex and the managed Python runtime it needs.</p></article>
+      <article><h2>RUN ANYWHERE</h2><p>Open a terminal and type <code>qdex</code>. First launch asks for your name and starting folder.</p></article>
+      <article><h2>OPEN SOURCE</h2><p>Free to use under the MIT license. Browse the formula and app source on GitHub.</p></article>
+    </section>
+    <aside class="note"><strong>Already using Homebrew?</strong> Paste the install command above. Need the full setup guide or the standalone installer? Visit the <a href="https://ard-tube.github.io/qdex/">Qdex project site</a>.</aside>
+    <footer><span>HOMEBREW-QDEX · OFFICIAL FORMULA REPOSITORY</span><span><a href="https://github.com/ard-tube/homebrew-qdex">GITHUB REPOSITORY</a></span></footer>
+  </main>
+</body>
+</html>
